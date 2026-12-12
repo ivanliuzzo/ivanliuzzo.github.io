@@ -29,6 +29,20 @@ label: CV
 </section>
 
 <section class="cv">
+  <h2 class="block__label">Film and Design</h2>
+  {% for e in cv.films %}
+  <div class="cv__row"><span class="cv__year">{{ e.years }}</span><p class="cv__item">“{{ e.title }}.” {{ e.text }}{% if e.place != "" %} {{ e.place }}.{% endif %}</p></div>
+  {% endfor %}
+</section>
+
+<section class="cv">
+  <h2 class="block__label">Lectures</h2>
+  {% for e in cv.lectures %}
+  <div class="cv__row"><span class="cv__year">{{ e.years }}</span><p class="cv__item">“{{ e.title }}.” {{ e.place }}.</p></div>
+  {% endfor %}
+</section>
+
+<section class="cv">
   <h2 class="block__label">Curatorial Work</h2>
   {% for e in cv.curatorial %}
   <div class="cv__row"><span class="cv__year">{{ e.years }}</span><p class="cv__item">“{{ e.title }}.” {{ e.text }} {{ e.place }}.</p></div>

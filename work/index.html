@@ -7,8 +7,13 @@ label: Work
 ---
 <h1 class="section__title">Work</h1>
 {% assign works = site.works | sort: "order" %}
+{% assign groups = "composition:Composition,film:Film,book:Book design" | split: "," %}
+{% for g in groups %}
+{% assign key = g | split: ":" | first %}
+{% assign name = g | split: ":" | last %}
+<p class="agenda__group-label">{{ name }}</p>
 <ul class="work-list">
-  {% for w in works %}
+  {% for w in works %}{% if w.category == key %}
   <li class="work-item{% if w.parent %} work-item--sub{% endif %}">
     <a class="work-item__main" href="{{ w.url | relative_url }}">
       <span class="work-item__title">{% if w.parent %}↳ {% endif %}{{ w.title }}</span>
@@ -16,5 +21,6 @@ label: Work
     </a>
     <span class="work-item__year">{{ w.year }}</span>
   </li>
-  {% endfor %}
+  {% endif %}{% endfor %}
 </ul>
+{% endfor %}

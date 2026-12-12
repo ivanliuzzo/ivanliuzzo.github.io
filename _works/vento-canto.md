@@ -1,4 +1,5 @@
 ---
+category: composition
 title: Vento – Canto
 year: 2026
 order: 10

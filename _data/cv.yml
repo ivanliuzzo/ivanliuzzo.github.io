@@ -3,9 +3,10 @@
 
 education:
   - { years: "2026", title: "M.A. in Digital Communication Environments", place: "HGK Basel (FHNW), Basel", note: "Thesis: “Atlas of the Sound of the Body”. Taught in English." }
-  - { years: "2024", title: "B.A. in Composition", place: "Hochschule für Musik (FHNW), Basel", note: "With Caspar Johannes Walter and Michel Roth." }
+  - { years: "2021–2024", title: "B.A. in Music Composition", place: "Hochschule für Musik (FHNW), Basel", note: "With Caspar Johannes Walter and Michel Roth." }
+  - { years: "2018", title: "Advanced Training Course in Light Design", place: "Italian Design Institute, Milan" }
   - { years: "2017–2020", title: "Private composition studies with Giorgio Netti", place: "" }
-  - { years: "", title: "Percussion studies", place: "Conservatorio di Musica Licinio Refice, Frosinone" }
+  - { years: "2016", title: "Diploma in Percussion Instruments (Vecchio Ordinamento)", place: "Conservatorio di Musica L. Refice, Frosinone" }
   - { years: "2023–", title: "Balinese gamelan", place: "Basel and Bali", note: "With Sigrid Winter and Martin Winter; selonding with I Wayan Pande Widiana, Bebandem." }
 
 compositions:
@@ -21,18 +22,30 @@ compositions:
   - year: "2025"
     items:
       - { title: "Irei / Tikur", text: "Album.", place: "ZOK Records, Lucerne" }
+      - { title: "Gentle Fire Basel", text: "With Simone Spampinato. Live realization.", place: "FOG Festival" }
       - { title: "Gentle Fire Basel", text: "With Simone Spampinato. Artist book.", place: "Dito Publishing, Rome" }
-      - { title: "DKP", text: "For guitar and brass quintet. Commission, Gian-Luca Prieto Schwarz.", place: "Basel" }
+      - { title: "Desa Kala Patra (DKP)", text: "For guitar and brass quintet. Commission, Gian Luca Prieto Schwarz.", place: "Basel" }
   - year: "2023"
     items:
       - { title: "Irei", text: "For guitar and percussion. Commission, Lorenzo Reggiani.", place: "" }
-      - { title: "", text: "Commission.", place: "Tesori della Musica, Basel" }
+      - { title: "Lasceremo al cielo i nostri occhi", text: "For soprano, nyckelharpa, hurdy-gurdy, gamba and harp. Text by F. Abbate. Commission.", place: "Tesori della Musica, Basel" }
   - year: "2022"
     items:
+      - { title: "Che tutto sia per il mio prossimo", text: "For four mechanical percussion and three jumpers.", place: "" }
       - { title: "", text: "Commission.", place: "Percussion Music Week, Basel" }
   - year: "2017–2019"
     items:
-      - { title: "Luce Nascosta", text: "From Ciclo Lurianico, for soprano saxophone quartet and soprano voice quartet.", place: "" }
+      - { title: "Luce Nascosta", text: "From Ciclo Lurianico (2017–2024), for soprano saxophone quartet and soprano voice quartet.", place: "" }
+
+films:
+  - { years: "2025", title: "Voci di Bronzo — The Gamelan of Basel", text: "Docu-essay, 60′. Selected, 4th Dimension Film Festival.", place: "Ubud, Bali" }
+  - { years: "2025", title: "Untitled", text: "Fiction essay, short movie, 13′, with Son Do.", place: "" }
+  - { years: "2025", title: "Ajitam Ca Jitam", text: "Short movie, 5′.", place: "" }
+  - { years: "2025–2026", title: "Ach, ich fühl’s", text: "Short movie, 5′, from Mozart’s Die Zauberflöte.", place: "" }
+  - { years: "2025", title: "Epiphany", text: "Booklet design, photo-concept, essay.", place: "" }
+
+lectures:
+  - { years: "2023", title: "SPIEL! Game as a critical practice — An introduction to the game designer Bruno Munari", text: "", place: "Hochschule für Musik FHNW, Basel" }
 
 curatorial:
   - { years: "2027", title: "GCG – Contemporary Music for Gamelan 2027", text: "Artistic director. March and October.", place: "Basel" }
@@ -41,7 +54,7 @@ curatorial:
 
 grants:
   - { years: "2026", title: "Fachausschuss Musik BS/BL", text: "GCG – Contemporary Music for Gamelan.", place: "Kanton Basel-Stadt" }
-  - { years: "2025", title: "Global Research Project Grant", text: "Research between Bali and Basel.", place: "Pro Helvetia" }
+  - { years: "2025", title: "Global Research Project Grant", text: "Balinese Culture and its Relationship with Basel — Bali (Gianyar, Kemenuh, Banjar Medahan).", place: "Pro Helvetia" }
   - { years: "2025", title: "Recherchebeitrag", text: "Tashtego — musikalische interkulturelle Forschung, zwischen Klangpraxis und Archiv.", place: "Kanton Basel-Stadt" }
 
 leadership:
