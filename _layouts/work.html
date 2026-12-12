@@ -1,0 +1,87 @@
+---
+layout: default
+---
+<article class="work">
+  <p class="back"><a href="{{ '/work/' | relative_url }}">← Work</a>{% if page.parent %} · <a href="{{ '/work/' | append: page.parent | append: '/' | relative_url }}">{{ page.parent_title }}</a>{% endif %}</p>
+
+  <h1 class="section__title">{{ page.title }}</h1>
+  {% if page.year %}<p class="work__year">{{ page.year }}</p>{% endif %}
+  {% if page.authors %}<p class="work__authors">{{ page.authors }}</p>{% endif %}
+  {% if page.subtitle %}<p class="work__subtitle">{{ page.subtitle }}</p>{% endif %}
+
+  {% if page.youtube %}
+  <div class="media media--video">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube }}" title="{{ page.title }}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  {% endif %}
+
+  {% if page.parts %}
+  <section class="block">
+    <h2 class="block__label">Works</h2>
+    <ul class="work-list">
+      {% for part in page.parts %}
+      <li class="work-item"><a class="work-item__main" href="{{ '/work/' | append: part.slug | append: '/' | relative_url }}"><span class="work-item__title">{{ part.title }}</span><span class="work-item__meta">{{ part.subtitle }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% assign body = content | strip %}
+  {% if body != "" %}
+  <section class="block block--text">
+{{ content }}
+  </section>
+  {% else %}
+  <p class="placeholder">Text to follow.</p>
+  {% endif %}
+
+  {% if page.performers %}
+  <section class="block">
+    <h2 class="block__label">Performers</h2>
+    <dl class="pairs">
+      {% for p in page.performers %}<dt>{{ p.name }}</dt><dd>{{ p.role }}</dd>
+      {% endfor %}
+    </dl>
+  </section>
+  {% endif %}
+
+  {% if page.details %}
+  <section class="block">
+    <h2 class="block__label">Details</h2>
+    <dl class="pairs">
+      {% for d in page.details %}<dt>{{ d.label }}</dt><dd>{{ d.value }}</dd>
+      {% endfor %}
+    </dl>
+  </section>
+  {% endif %}
+
+  {% if page.performances %}
+  <section class="block">
+    <h2 class="block__label">Performances</h2>
+    <ul class="plain">
+      {% for p in page.performances %}<li>{{ p }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if page.credits %}
+  <section class="block">
+    <h2 class="block__label">Credits</h2>
+    <dl class="pairs">
+      {% for c in page.credits %}<dt>{{ c.label }}</dt><dd>{{ c.value }}</dd>
+      {% endfor %}
+    </dl>
+  </section>
+  {% endif %}
+
+  {% if page.links %}
+  <section class="block">
+    <h2 class="block__label">Links</h2>
+    <ul class="plain">
+      {% for l in page.links %}<li><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }} ↗</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</article>

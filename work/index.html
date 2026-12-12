@@ -1,0 +1,20 @@
+---
+layout: default
+title: Work
+section: work
+num: "01"
+label: Work
+---
+<h1 class="section__title">Work</h1>
+{% assign works = site.works | sort: "order" %}
+<ul class="work-list">
+  {% for w in works %}
+  <li class="work-item{% if w.parent %} work-item--sub{% endif %}">
+    <a class="work-item__main" href="{{ w.url | relative_url }}">
+      <span class="work-item__title">{% if w.parent %}↳ {% endif %}{{ w.title }}</span>
+      {% if w.subtitle %}<span class="work-item__meta">{{ w.subtitle }}</span>{% endif %}
+    </a>
+    <span class="work-item__year">{{ w.year }}</span>
+  </li>
+  {% endfor %}
+</ul>

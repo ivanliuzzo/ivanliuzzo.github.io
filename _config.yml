@@ -1,0 +1,24 @@
+title: Ivan Liuzzo
+description: Composer & Visual Designer — Basel
+url: ""            # dopo l'acquisto del dominio: "https://www.tuodominio.com"
+baseurl: ""
+lang: en
+permalink: /texts/:year/:month/:day/:title/
+markdown: kramdown
+timezone: Europe/Zurich
+
+# Buttondown: sostituisci con il tuo username
+buttondown_user: "USERNAME"
+
+collections:
+  works:
+    output: true
+    permalink: /work/:name/
+
+defaults:
+  - scope: { path: "", type: works }
+    values: { layout: work, section: work, num: "01", label: Work }
+  - scope: { path: "", type: posts }
+    values: { layout: text, section: texts, num: "03", label: Texts }
+
+exclude: [README.md, GUIDA.md]

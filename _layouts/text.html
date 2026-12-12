@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<article class="text">
+  <p class="back"><a href="{{ '/texts/' | relative_url }}">← Texts</a></p>
+  <p class="text__date">{% if page.number %}N.{{ page.number }} · {% endif %}{{ page.date | date: "%-d %B %Y" }}</p>
+  <h1 class="text__title">{{ page.title }}</h1>
+  {% if page.place %}<p class="text__place">{{ page.place }}</p>{% endif %}
+  {% if page.soundcloud %}
+  <div class="media media--audio">
+    <iframe src="https://w.soundcloud.com/player/?url={{ page.soundcloud | uri_escape }}&color=%23000000&inverse=false&auto_play=false&show_user=false&visual=false" title="{{ page.title }} — audio" loading="lazy" allow="autoplay"></iframe>
+  </div>
+  {% endif %}
+  <div class="text__body">
+{{ content }}
+  </div>
+  {% if page.photos %}
+  <div class="photos">
+    {% for ph in page.photos %}<figure><img src="{{ ph.src | relative_url }}" alt="{{ ph.caption | default: page.title }}" loading="lazy">{% if ph.caption %}<figcaption>{{ ph.caption }}</figcaption>{% endif %}</figure>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <section class="newsletter">
+    <p class="newsletter__label">Texts arrive by email every week.</p>
+    <form class="newsletter__form" action="https://buttondown.com/api/emails/embed-subscribe/{{ site.buttondown_user }}" method="post" target="_blank">
+      <input type="email" name="email" placeholder="email" required aria-label="Email">
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+</article>

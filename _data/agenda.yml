@@ -1,0 +1,9 @@
+# Agenda — aggiungi/sposta le voci qui. Nessun HTML da toccare.
+upcoming:
+  - { date: "from 26 March 2027", title: "GCG — Contemporary Music for Gamelan 2027", place: "Basel" }
+  - { date: "2027", title: "Ensemble Proton Bern — new work", place: "Bern" }
+past:
+  - { date: "23–25 October 2026", title: "Always. Already there. — Tikur", place: "Barbican Centre, London" }
+  - { date: "July 2026", title: "Thailand International Composition Festival", place: "Mahidol University, Bangkok" }
+  - { date: "7 June 2026", title: "GCG — Contemporary Music for Gamelan", place: "Sommercasino, Basel" }
+  - { date: "17–18 January 2026", title: "Vento – Canto — premiere", place: "National Theater Taichung, Taiwan" }

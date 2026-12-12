@@ -1,0 +1,20 @@
+---
+layout: default
+title: Agenda
+section: agenda
+num: "04"
+label: Agenda
+---
+<h1 class="section__title">Agenda</h1>
+<p class="agenda__group-label">Upcoming</p>
+<ul class="work-list">
+  {% for e in site.data.agenda.upcoming %}
+  <li class="work-item"><div class="work-item__main"><span class="work-item__title">{{ e.title }}</span><span class="work-item__meta">{{ e.place }}</span></div><span class="work-item__year">{{ e.date }}</span></li>
+  {% endfor %}
+</ul>
+<p class="agenda__group-label">Selected past</p>
+<ul class="work-list">
+  {% for e in site.data.agenda.past %}
+  <li class="work-item"><div class="work-item__main"><span class="work-item__title">{{ e.title }}</span><span class="work-item__meta">{{ e.place }}</span></div><span class="work-item__year">{{ e.date }}</span></li>
+  {% endfor %}
+</ul>

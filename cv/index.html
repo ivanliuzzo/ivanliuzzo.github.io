@@ -1,0 +1,57 @@
+---
+layout: default
+title: CV
+section: contact
+num: "05"
+label: CV
+---
+<p class="back"><a href="{{ '/contact/' | relative_url }}">← Contact</a></p>
+<h1 class="section__title">Curriculum Vitae</h1>
+<p class="cv__head">Ivan Liuzzo — Composer &amp; Visual Designer — Basel<br>ivan.liuzzo.contact@gmail.com</p>
+{% if site.data.cv_pdf %}<p class="cv__pdf"><a href="{{ site.data.cv_pdf | relative_url }}">PDF download ↓</a></p>{% endif %}
+
+{% assign cv = site.data.cv %}
+
+<section class="cv">
+  <h2 class="block__label">Education</h2>
+  {% for e in cv.education %}
+  <div class="cv__row"><span class="cv__year">{{ e.years }}</span><div><strong>{{ e.title }}</strong>{% if e.place != "" %}<br>{{ e.place }}{% endif %}{% if e.note %}<br><span class="cv__note">{{ e.note }}</span>{% endif %}</div></div>
+  {% endfor %}
+</section>
+
+<section class="cv">
+  <h2 class="block__label">Compositions and Performances</h2>
+  {% for y in cv.compositions %}
+  <div class="cv__row"><span class="cv__year">{{ y.year }}</span><div>
+    {% for i in y.items %}<p class="cv__item">{% if i.title != "" %}“{{ i.title }}.” {% endif %}{{ i.text }}{% if i.place != "" %} {{ i.place }}.{% endif %}</p>{% endfor %}
+  </div></div>
+  {% endfor %}
+</section>
+
+<section class="cv">
+  <h2 class="block__label">Curatorial Work</h2>
+  {% for e in cv.curatorial %}
+  <div class="cv__row"><span class="cv__year">{{ e.years }}</span><p class="cv__item">“{{ e.title }}.” {{ e.text }} {{ e.place }}.</p></div>
+  {% endfor %}
+</section>
+
+<section class="cv">
+  <h2 class="block__label">Grants</h2>
+  {% for e in cv.grants %}
+  <div class="cv__row"><span class="cv__year">{{ e.years }}</span><p class="cv__item">{{ e.title }}, {{ e.place }}. {{ e.text }}</p></div>
+  {% endfor %}
+</section>
+
+<section class="cv">
+  <h2 class="block__label">Service and Leadership</h2>
+  {% for e in cv.leadership %}
+  <div class="cv__row"><span class="cv__year">{{ e.years }}</span><p class="cv__item">{{ e.title }}, {{ e.place }}.</p></div>
+  {% endfor %}
+</section>
+
+<section class="cv">
+  <h2 class="block__label">Languages</h2>
+  {% for l in cv.languages %}
+  <div class="cv__row"><span class="cv__year">{{ l.name }}</span><p class="cv__item">{{ l.level }}</p></div>
+  {% endfor %}
+</section>

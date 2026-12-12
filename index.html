@@ -1,0 +1,26 @@
+---
+layout: default
+title: Ivan Liuzzo
+section: home
+---
+<section class="home">
+  <h1 class="home__name">Ivan<br>Liuzzo</h1>
+  <p class="home__role">Composer &amp; Visual Designer</p>
+  <p class="home__loc">Basel</p>
+
+  <!-- NOW: una riga, da aggiornare a mano -->
+  <p class="home__now"><span class="home__now-label">Now</span> In Bali until January 2027 — studying selonding in Bebandem.</p>
+
+  {% assign latest = site.posts | first %}
+  {% if latest %}
+  <p class="home__latest"><span class="home__now-label">Latest text</span> <a href="{{ latest.url | relative_url }}">{{ latest.title }}</a> — {{ latest.date | date: "%-d %B %Y" }}</p>
+  {% endif %}
+
+  <section class="newsletter">
+    <p class="newsletter__label">Weekly texts by email.</p>
+    <form class="newsletter__form" action="https://buttondown.com/api/emails/embed-subscribe/{{ site.buttondown_user }}" method="post" target="_blank">
+      <input type="email" name="email" placeholder="email" required aria-label="Email">
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+</section>

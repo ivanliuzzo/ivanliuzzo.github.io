@@ -1,0 +1,58 @@
+# CV — modifica qui. Le sezioni compaiono nell'ordine di questo file.
+# Formato voce: { title: "...", text: "...", place: "..." } — title e place facoltativi.
+
+education:
+  - { years: "2026", title: "M.A. in Digital Communication Environments", place: "HGK Basel (FHNW), Basel", note: "Thesis: “Atlas of the Sound of the Body”. Taught in English." }
+  - { years: "2024", title: "B.A. in Composition", place: "Hochschule für Musik (FHNW), Basel", note: "With Caspar Johannes Walter and Michel Roth." }
+  - { years: "2017–2020", title: "Private composition studies with Giorgio Netti", place: "" }
+  - { years: "", title: "Percussion studies", place: "Conservatorio di Musica Licinio Refice, Frosinone" }
+  - { years: "2023–", title: "Balinese gamelan", place: "Basel and Bali", note: "With Sigrid Winter and Martin Winter; selonding with I Wayan Pande Widiana, Bebandem." }
+
+compositions:
+  - year: "2027"
+    items:
+      - { title: "New work", text: "Commission.", place: "Ensemble Proton Bern, Bern" }
+  - year: "2026"
+    items:
+      - { title: "Tikur", text: "Always. Already there., curated by Elaine Mitchener.", place: "Barbican Centre and Guildhall School of Music and Drama, London" }
+      - { title: "", text: "Selected composer, Thailand International Composition Festival.", place: "Mahidol University, Bangkok" }
+      - { title: "Orizzonte – Ascensione I", text: "Commission, Kanton Basel-Stadt. Premiere by Tashtego, GCG – Contemporary Music for Gamelan.", place: "Sommercasino, Basel" }
+      - { title: "Vento – Canto", text: "Premiere. Yi-Te Chang, Halo Choir.", place: "National Theater Taichung, Black Box, Taichung" }
+  - year: "2025"
+    items:
+      - { title: "Irei / Tikur", text: "Album.", place: "ZOK Records, Lucerne" }
+      - { title: "Gentle Fire Basel", text: "With Simone Spampinato. Artist book.", place: "Dito Publishing, Rome" }
+      - { title: "DKP", text: "For guitar and brass quintet. Commission, Gian-Luca Prieto Schwarz.", place: "Basel" }
+  - year: "2023"
+    items:
+      - { title: "Irei", text: "For guitar and percussion. Commission, Lorenzo Reggiani.", place: "" }
+      - { title: "", text: "Commission.", place: "Tesori della Musica, Basel" }
+  - year: "2022"
+    items:
+      - { title: "", text: "Commission.", place: "Percussion Music Week, Basel" }
+  - year: "2017–2019"
+    items:
+      - { title: "Luce Nascosta", text: "From Ciclo Lurianico, for soprano saxophone quartet and soprano voice quartet.", place: "" }
+
+curatorial:
+  - { years: "2027", title: "GCG – Contemporary Music for Gamelan 2027", text: "Artistic director. March and October.", place: "Basel" }
+  - { years: "2026", title: "GCG – Contemporary Music for Gamelan", text: "Artistic director. Supported by Kulturfonds Basel-Stadt and Musik Akademie Basel.", place: "Sommercasino, Basel" }
+  - { years: "2017–2021", title: "Avidi Lumi", text: "Workshops and concerts of new music, electroacoustic music and contemporary repertoire.", place: "Rome" }
+
+grants:
+  - { years: "2026", title: "Fachausschuss Musik BS/BL", text: "GCG – Contemporary Music for Gamelan.", place: "Kanton Basel-Stadt" }
+  - { years: "2025", title: "Global Research Project Grant", text: "Research between Bali and Basel.", place: "Pro Helvetia" }
+  - { years: "2025", title: "Recherchebeitrag", text: "Tashtego — musikalische interkulturelle Forschung, zwischen Klangpraxis und Archiv.", place: "Kanton Basel-Stadt" }
+
+leadership:
+  - { years: "2026–", title: "President", place: "Avidi Lumi CH, Basel" }
+  - { years: "2026–", title: "Artistic director", place: "GCG – Contemporary Music for Gamelan, Basel" }
+  - { years: "2025–", title: "Founder and director", place: "Tashtego, Basel" }
+  - { years: "2017–2021", title: "Founder", place: "Avidi Lumi, Rome" }
+
+languages:
+  - { name: Italian, level: "Native" }
+  - { name: English, level: "B1–B2 (M.A. taught in English)" }
+  - { name: German, level: "B1 (telc, 2023)" }
+  - { name: Indonesian, level: "BIPA 1" }
+  - { name: French, level: "A1" }
