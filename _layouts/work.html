@@ -15,6 +15,12 @@ layout: default
   </div>
   {% endif %}
 
+  {% if page.soundcloud %}
+  <div class="media media--audio">
+    <iframe src="https://w.soundcloud.com/player/?url={{ page.soundcloud | uri_escape }}&color=%23000000&auto_play=false&show_user=false&visual=false" title="{{ page.title }} — audio" loading="lazy" allow="autoplay"></iframe>
+  </div>
+  {% endif %}
+
   {% if page.parts %}
   <section class="block">
     <h2 class="block__label">Works</h2>

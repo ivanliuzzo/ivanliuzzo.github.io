@@ -88,7 +88,9 @@ Un sotto-lavoro (come Irei dentro Irei / Tikur) ha in più `parent: irei-tikur` 
 
 - Agenda: modifica `_data/agenda.yml`.
 - Riga "Now": in `index.html`, la riga che inizia con `<p class="home__now">`.
-- Contatti: `contact/index.html` (link Instagram, SoundCloud, PDF).
+- Contatti: `contact/index.html` (link Instagram, SoundCloud).
+- CV: `_data/cv.yml`.
+- Audio SoundCloud in un lavoro: aggiungi `soundcloud: https://soundcloud.com/...` nell'intestazione.
 
 ## 5. Newsletter (Buttondown)
 

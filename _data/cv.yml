@@ -31,8 +31,7 @@ compositions:
       - { title: "Lasceremo al cielo i nostri occhi", text: "For soprano, nyckelharpa, hurdy-gurdy, gamba and harp. Text by F. Abbate. Commission.", place: "Tesori della Musica, Basel" }
   - year: "2022"
     items:
-      - { title: "Che tutto sia per il mio prossimo", text: "For four mechanical percussion and three jumpers.", place: "" }
-      - { title: "", text: "Commission.", place: "Percussion Music Week, Basel" }
+      - { title: "Che tutto sia per il mio prossimo", text: "For four mechanical percussion and three jumpers. Commission.", place: "Percussion Music Week, Basel" }
   - year: "2017–2019"
     items:
       - { title: "Luce Nascosta", text: "From Ciclo Lurianico (2017–2024), for soprano saxophone quartet and soprano voice quartet.", place: "" }
